@@ -1,3 +1,4 @@
+import Doc from "#components/Doc"
 import Hero from "#components/Hero"
 import Navbar from "#components/Navbar"
 
@@ -6,6 +7,7 @@ const App = () => {
     <main>
       <Navbar />
       <Hero />
+      <Doc />
     </main>
   )
 }

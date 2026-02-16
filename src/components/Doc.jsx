@@ -1,10 +1,12 @@
 import { dockApps } from "#constans"
+import useWindowStrore from "#store/window";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { useRef } from "react";
 import { Tooltip } from "react-tooltip";
 
 const Doc = () => {
+  const { openWindow, closeWindow, windows } = useWindowStrore();
   const dockRef = useRef(null);
 
   useGSAP(() => {
@@ -50,7 +52,14 @@ const Doc = () => {
   }, []);
 
   const toggleApp = (app) => {
-    // TODO: Implement open window logic
+    if (!app.canOpen) return;
+    const window = windows[app.id];
+    
+    if(window.isOpen) {
+      closeWindow(app.id);
+    } else {
+      openWindow(app.id);
+    }
   };
 
   return (

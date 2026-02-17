@@ -1,6 +1,7 @@
 import Doc from "#components/Doc"
 import Hero from "#components/Hero"
 import Navbar from "#components/Navbar"
+import ContactWindow from "#windows/Contact";
 import FinderWindow from "#windows/Finder";
 import ImageWindow from "#windows/ImageWindow";
 import ResumeWindow from "#windows/Resume";
@@ -25,6 +26,7 @@ const App = () => {
       <FinderWindow />
       <TextWindow />
       <ImageWindow />
+      <ContactWindow />
     </main>
   )
 }

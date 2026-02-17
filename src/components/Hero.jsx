@@ -7,17 +7,17 @@ const FONT_WEIGHTS = {
   title: { min: 400, max: 800, default: 400}
 };
 
-const renderText = (text, className, baseWeight = 400) => {
-  return [... text].map((char, i) => (
-    <span
-      key={i}
-      className={className}
-      style={{fontVariationSettings: `"wght" ${baseWeight}` }}
-    >
-      {char === "" ? "\u00A0" : char}
-    </span>
-  ))
-};
+// const renderText = (text, className, baseWeight = 400) => {
+//   return [... text].map((char, i) => (
+//     <span
+//       key={i}
+//       className={className}
+//       style={{fontVariationSettings: `"wght" ${baseWeight}` }}
+//     >
+//       {char === "" ? "\u00A0" : char}
+//     </span>
+//   ))
+// };
 
 const setupTextHover = (container, type) => {
   if (!container) return () => {};
@@ -80,9 +80,9 @@ const Hero = () => {
       <h1 ref={titleRef} className="mt-7">
         {renderText("portfolio", "text-9xl italic font-georama")}
       </h1> */}
-      <h1 ref={titleRef} className="mt-7">
+      {/* <h1 ref={titleRef} className="mt-7">
         {renderText("Welcome", "text-9xl italic font-georama")}
-      </h1>
+      </h1> */}
 
       <div className="small-screen">
         <p>This portfolio is designed for desktop/tablet screens only.</p>

@@ -1,7 +1,22 @@
+"use client";
+
 import { navIcons, navLinks } from "#constans"
+import useWindowStrore from "#store/window"
 import dayjs from "dayjs"
+import { useEffect, useState } from "react";
 
 const Navbar = () => {
+  const { openWindow } = useWindowStrore();
+  const [time, setTime] = useState(dayjs());
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setTime(dayjs());
+    }, 1000);
+
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <nav>
       <div>
@@ -9,8 +24,8 @@ const Navbar = () => {
         <p className="font-bold">Agata's Portfolio</p>
 
         <ul>
-          {navLinks.map(({ id, name }) => (
-            <li key={id}>
+          {navLinks.map(({ id, name, type }) => (
+            <li key={id} onClick={() => openWindow(type)}>
               <p>{name}</p>
             </li>
           ))}
@@ -26,7 +41,7 @@ const Navbar = () => {
           ))}
         </ul>
 
-        <time>{dayjs().format("ddd MMM D h:mm A")}</time>
+        <time>{time.format("ddd MMM D h:mm A")}</time>
       </div>
     </nav>
   )

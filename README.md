@@ -1,16 +1,57 @@
-# React + Vite
+# 🌐 Agata – Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio website 👋  
 
-Currently, two official plugins are available:
+This project showcases who I am, the projects I’ve built, and the skills I’ve developed as a Frontend Engineer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 About Me
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Hi, I’m **Ayu Widya Agata** — a passionate Frontend Engineer from Indonesia who loves building clean, responsive, and user-friendly web applications.
 
-## Expanding the ESLint configuration
+I enjoy working with modern JavaScript frameworks, creating smooth user experiences, and continuously learning new technologies.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠 Tech Stack
+
+This portfolio is built using:
+
+- React
+- GSAP
+- Tailwind CSS
+
+---
+
+## ✨ Features
+
+- Responsive and modern UI
+- Smooth navigation
+- Project showcase section
+- Contact section
+
+---
+
+## 📂 Project Structure
+
+The project is built with **React + Vite** for a fast development experience. The concept and initial inspiration for this portfolio were learned from JS Mastery.
+
+---
+
+## 🧑‍💻 Getting Started
+
+To run this project locally:
+
+```bash
+# Clone the repository
+git clone https://github.com/ayuwidyaagata/portfolio.git 
+
+# Navigate into the project
+cd your-repo
+
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev

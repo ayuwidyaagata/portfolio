@@ -101,6 +101,17 @@ export const techStack = [
   },
 ];
 
+export const blogPosts = [
+  {
+    id: 1,
+    date: "",
+    title:
+      "",
+    image: "",
+    link: "",
+  },
+];
+
 const INITIAL_Z_INDEX = 1000;
 
 const WINDOW_CONFIG = {

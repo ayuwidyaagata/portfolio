@@ -80,9 +80,9 @@ const Hero = () => {
       <h1 ref={titleRef} className="mt-7">
         {renderText("portfolio", "text-9xl italic font-georama")}
       </h1> */}
-      <h1 ref={titleRef} className="mt-7">
+      {/* <h1 ref={titleRef} className="mt-7">
         {renderText("Welcome", "text-9xl italic font-georama")}
-      </h1>
+      </h1> */}
 
       <div className="small-screen">
         <p>This portfolio is designed for desktop/tablet screens only.</p>

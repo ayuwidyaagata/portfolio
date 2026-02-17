@@ -1,6 +1,12 @@
 import Doc from "#components/Doc"
 import Hero from "#components/Hero"
 import Navbar from "#components/Navbar"
+import SafariWindow from "#windows/Safari";
+import TerminalWindow from "#windows/Terminal";
+import gsap from "gsap";
+import { Draggable } from "gsap/all";
+
+gsap.registerPlugin(Draggable);
 
 const App = () => {
   return (
@@ -8,6 +14,9 @@ const App = () => {
       <Navbar />
       <Hero />
       <Doc />
+
+      <TerminalWindow />
+      <SafariWindow />
     </main>
   )
 }

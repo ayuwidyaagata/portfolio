@@ -1,6 +1,7 @@
 import Doc from "#components/Doc"
 import Hero from "#components/Hero"
 import Navbar from "#components/Navbar"
+import FinderWindow from "#windows/Finder";
 import ResumeWindow from "#windows/Resume";
 import SafariWindow from "#windows/Safari";
 import TerminalWindow from "#windows/Terminal";
@@ -19,6 +20,7 @@ const App = () => {
       <TerminalWindow />
       <SafariWindow />
       <ResumeWindow />
+      <FinderWindow />
     </main>
   )
 }

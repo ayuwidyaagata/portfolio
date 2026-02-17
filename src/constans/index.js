@@ -401,7 +401,7 @@ const RESUME_LOCATION = {
   children: [
     {
       id: 1,
-      name: "Resume.pdf",
+      name: "Resume - Ayu Widya Agata 2026.pdf",
       icon: "/images/pdf.png",
       kind: "file",
       fileType: "pdf",

@@ -5,6 +5,7 @@ import FinderWindow from "#windows/Finder";
 import ResumeWindow from "#windows/Resume";
 import SafariWindow from "#windows/Safari";
 import TerminalWindow from "#windows/Terminal";
+import TextWindow from "#windows/Text";
 import gsap from "gsap";
 import { Draggable } from "gsap/all";
 
@@ -21,6 +22,7 @@ const App = () => {
       <SafariWindow />
       <ResumeWindow />
       <FinderWindow />
+      <TextWindow />
     </main>
   )
 }

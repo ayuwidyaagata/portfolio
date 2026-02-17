@@ -23,7 +23,7 @@ const ImageWindowContent = () => {
             <img 
               src={imageUrl} 
               alt={name} 
-              className="w-full h-auto max-h-[70vh] object-contain rounded" />
+              className="w-full h-auto max-h-[75vh] object-cover rounded" />
           </div>
         ) : null}
       </div>

@@ -45,8 +45,8 @@ const Finder = () => {
             </ul>
           </div>
 
-          <div>
-            <h3>Work</h3>
+          <div className="min-h-40">
+            <h3>Projects</h3>
             <ul>
               {locations.work.children.map((item) => (
                 <li 

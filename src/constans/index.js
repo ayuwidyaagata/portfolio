@@ -77,7 +77,7 @@ export const dockApps = [
 export const techStack = [
   {
     category: "Frontend",
-    items: ["React.js", "Next.js", "TypeScript"],
+    items: ["React.js", "Next.js", "Vue", "Svelte", "TypeScript", "JavaScript"],
   },
   {
     category: "Mobile",
@@ -89,15 +89,15 @@ export const techStack = [
   },
   {
     category: "Backend",
-    items: ["Node.js", "NestJS"],
+    items: ["Node.js", "NestJS", "Express.js", "TypeScript"],
   },
   {
-    category: "Database",
-    items: ["PostgreSQL", "MySQL"],
+    category: "Cloud & Database",
+    items: ["AWS", "PostgreSQL", "MySQL", "MongoDB"],
   },
   {
-    category: "Tools",
-    items: ["Git", "GitHub", "Figma"],
+    category: "Tools & Practices",
+    items: ["Git", "GitHub", "Figma", "Jest", "CI/CD", "Agile"],
   },
 ];
 
@@ -269,7 +269,7 @@ const RESUME_LOCATION = {
   children: [
     {
       id: 1,
-      name: "Resume - Ayu Widya Agata 2026.pdf",
+      name: "Resume_Ayu_Widya_Agata.pdf",
       icon: "/images/pdf.png",
       kind: "file",
       fileType: "pdf",

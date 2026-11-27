@@ -15,14 +15,14 @@ const Resume = () => {
     <>
       <div id="window-header">
         <WindowControls target="resume" />
-        <h2>Resume - Ayu Widya Agata 2026.pdf</h2>
+        <h2>Resume_Ayu_Widya_Agata.pdf</h2>
 
-        <a href="files/Resume - Ayu Widya Agata 2026.pdf" download className="cursor-pointer" title="Download resume">
+        <a href="files/Resume_Ayu_Widya_Agata.pdf" download className="cursor-pointer" title="Download resume">
           <Download className="icon" />
         </a>
       </div>
 
-      <Document file="files/Resume - Ayu Widya Agata 2026.pdf">
+      <Document file="files/Resume_Ayu_Widya_Agata.pdf">
         <Page
           pageNumber={1}
           renderTextLayer
